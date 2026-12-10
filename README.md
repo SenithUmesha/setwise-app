@@ -36,7 +36,7 @@
 
 ## SetWise 2.1
 
-**Version 2.1.0 · build 34** was released on the **App Store on October 13, 2026**. The latest documented source checkpoint is **2.1.1 (35)**, uploaded to App Store Connect and reported VALID on October 27, 2026. It targets iOS 17.0 and passed simulator builds, 262 unit tests and limited UI smoke checks; full device, purchase and data-regression acceptance and public rollout are not independently confirmed.
+**Version 2.1.0 · build 34** was released on the **App Store on October 13, 2026**. **[Version 2.1.1](https://apps.apple.com/us/app/setwise-workout-recovery/id6796000747)** is publicly listed on the US App Store with an October 27, 2026 release date and iOS/iPadOS 17 support (verified December 11). The private source/upload is 2.1.1 (35); the store listing does not identify the exact build. Simulator builds, 262 unit tests and limited UI smoke passed; full device and data-regression evidence remains separately tracked.
 
 SetWise 2.1 keeps the gym-floor workflow local-first while adding private sync and a separate recovery path:
 
@@ -246,16 +246,16 @@ Full policy: **[setwise.senithumesha.com/privacy](https://setwise.senithumesha.c
 | | |
 |---|---|
 | Latest documented source / upload | `2.1.1 (35)` |
-| Last documented live build | `34` |
-| Status | Released on the App Store on October 13, 2026 |
-| Live App Store version | `2.1.0 (34)` |
-| Minimum OS | Last documented live 2.1.0: iOS 26.5; 2.1.1 source targets iOS 17.0 |
+| Historical verified build | `34` (2.1.0) |
+| Status | 2.1.1 publicly listed October 27, 2026 |
+| Live US App Store marketing version | `2.1.1` |
+| Minimum OS | iOS/iPadOS 17.0 |
 | Purchase model | Free core + one-time lifetime SetWise Pro |
 | Primary data model | Local-first SwiftData |
 | Cloud sync | Private CloudKit sync in 2.1 |
 | Recovery path | Independent versioned JSON backup/restore |
 
-Build 34 was verified and released. Build 35 adds iOS 17 compatibility work, StoreKit pending/restore stabilization and App Shortcut routing improvements. App Store Connect upload is documented separately from App Review, device acceptance and public availability. Store listings remain authoritative.
+Build 34 was verified and released. Build 35 adds iOS 17 compatibility work, StoreKit pending/restore stabilization and App Shortcut routing improvements. The public listing confirms 2.1.1 release; exact build provenance and full device acceptance are separate verification records.
 
 ---
 
