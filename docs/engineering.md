@@ -4,7 +4,7 @@ This is the technical companion to the public [SetWise README](../README.md).
 
 The production source lives in a private repository, so this document focuses on architecture, data flow, release boundaries, and platform decisions rather than reproducing commercial implementation code.
 
-> **Release evidence:** SetWise `2.1.0 (34)` was released October 13, 2026. The latest documented source/upload is `2.1.1 (35)`, reported VALID in App Store Connect October 27; public rollout is not independently confirmed.
+> **Release evidence:** SetWise `2.1.0 (34)` was released October 13, 2026. The latest documented source/upload is `2.1.1 (35)`, reported VALID in App Store Connect October 27. The [US App Store](https://apps.apple.com/us/app/setwise-workout-recovery/id6796000747) lists 2.1.1 released October 27 with iOS/iPadOS 17 support (verified December 11, 2026).
 
 ---
 
@@ -400,9 +400,9 @@ Current state:
 | | |
 |---|---|
 | Latest documented source / upload | `2.1.1 (35)` |
-| Last documented live release | `2.1.0 (34)`, October 13, 2026 |
-| App Store Connect | Build 35 reported VALID; App Review and rollout not verified |
-| Minimum OS | 2.1.0: iOS 26.5; 2.1.1 source target: iOS 17.0 |
+| Live US App Store marketing version | `2.1.1`, October 27, 2026 |
+| App Store Connect | Build 35 reported VALID; exact live build not exposed publicly |
+| Minimum OS | iOS/iPadOS 17.0 on the current listing |
 | Private iCloud sync | Included in 2.1 |
 | Independent backup/restore | Included in 2.1 |
 
